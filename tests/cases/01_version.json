@@ -1,0 +1,10 @@
+{
+  "args": [
+    "--version"
+  ],
+  "expect_exit": 0,
+  "stdout_contains": [
+    "GNU Awk 5.4.2",
+    "1989, 1991-2026"
+  ]
+}

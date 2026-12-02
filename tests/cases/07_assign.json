@@ -1,0 +1,9 @@
+{
+  "args": [
+    "-v",
+    "n=3",
+    "BEGIN{print n}"
+  ],
+  "expect_exit": 0,
+  "expect_stdout": "3\n"
+}

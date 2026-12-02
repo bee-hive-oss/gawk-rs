@@ -1,0 +1,8 @@
+{
+  "args": [
+    "{print $2}"
+  ],
+  "stdin": "x y z\n",
+  "expect_exit": 0,
+  "expect_stdout": "y\n"
+}

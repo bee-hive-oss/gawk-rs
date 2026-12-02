@@ -1,0 +1,11 @@
+[package]
+name = "gawk"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+description = "Faithful Rust port of GNU awk (gawk) 5.4.2"
+publish = false
+
+[[bin]]
+name = "gawk"
+path = "src/main.rs"

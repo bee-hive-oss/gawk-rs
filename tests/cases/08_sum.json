@@ -1,0 +1,8 @@
+{
+  "args": [
+    "{s+=$1} END{print s+0}"
+  ],
+  "stdin": "2\n3\n",
+  "expect_exit": 0,
+  "expect_stdout": "5\n"
+}

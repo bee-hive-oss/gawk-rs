@@ -1,0 +1,8 @@
+{
+  "args": [
+    "BEGIN{print \"B\"} END{print \"E\"}"
+  ],
+  "stdin": "",
+  "expect_exit": 0,
+  "expect_stdout": "B\nE\n"
+}

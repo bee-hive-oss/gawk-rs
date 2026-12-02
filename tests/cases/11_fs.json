@@ -1,0 +1,10 @@
+{
+  "args": [
+    "-F",
+    ":",
+    "{print $1}"
+  ],
+  "stdin": "a:b:c\n",
+  "expect_exit": 0,
+  "expect_stdout": "a\n"
+}

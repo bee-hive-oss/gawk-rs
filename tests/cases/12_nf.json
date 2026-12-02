@@ -1,0 +1,8 @@
+{
+  "args": [
+    "{print NF}"
+  ],
+  "stdin": "one two three\n",
+  "expect_exit": 0,
+  "expect_stdout": "3\n"
+}
