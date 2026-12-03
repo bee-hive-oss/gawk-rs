@@ -8,3 +8,11 @@ auto = true                       # automatic SCOREBOARD.md rows
 
 [tests]
 command = "./check.sh"            # the public test command, run on GitHub and on Levo
+
+[github_ci]
+reference = "/usr/local/bin/gawk"
+tool = "GNU Awk 5.4.2"
+
+[github_ci.counts]
+GNU_SELFCHECK = { total = 663, min = 382 }
+GNU_TESTSUITE = { total = 663, min = 0 }
