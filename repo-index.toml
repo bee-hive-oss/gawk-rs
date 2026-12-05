@@ -16,3 +16,8 @@ tool = "GNU Awk 5.4.2"
 [github_ci.counts]
 GNU_SELFCHECK = { total = 663, min = 382 }
 GNU_TESTSUITE = { total = 663, min = 0 }
+
+[site]
+description = "A planned Rust port of GNU awk (gawk)."
+upstream = "GNU awk 5.4.2"
+status = "planned"
