@@ -1,5 +1,13 @@
 # gawk-rs
 
+[![CI](https://img.shields.io/github/actions/workflow/status/bee-hive-oss/gawk-rs/.github/workflows/ci.yml?branch=main&label=CI)](https://github.com/bee-hive-oss/gawk-rs/blob/main/.github/workflows/ci.yml)
+[![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
+[![0/663](https://img.shields.io/badge/official_suite-0%2F663-lightgrey)](SCOREBOARD.md)
+
+Part of [Bee Hive OSS](https://beehive-oss.pages.dev).
+
+Official GNU awk (gawk) 5.4.2 test suite score: **0/663**. See [SCOREBOARD.md](SCOREBOARD.md).
+
 A faithful Rust port of [GNU awk (gawk)](https://www.gnu.org/software/gawk/) 5.4.2.
 The program is meant to match GNU awk (gawk): the same messages, exit codes, and
 files written. It does not add features beyond that port.
