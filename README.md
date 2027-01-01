@@ -4,7 +4,7 @@
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
 [![0/663](https://img.shields.io/badge/official_suite-0%2F663-lightgrey)](SCOREBOARD.md)
 
-Part of [Bee Hive OSS](https://beehive-oss.pages.dev).
+Part of [Bee Hive OSS](https://beehiveoss.org).
 
 Official GNU awk (gawk) 5.4.2 test suite score: **0/663**. See [SCOREBOARD.md](SCOREBOARD.md).
 
